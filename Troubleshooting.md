@@ -18,6 +18,22 @@ every controller Homebase sees. If it isn't there, reconnect it or try a cable.
 Homebase only reacts to menu buttons while it is in front; press **Home** to
 bring it forward.
 
+**The pointer moves twice as far, or clicks happen twice (desktop mode).**
+Steam's Desktop Layout is also turning the controller into a mouse. Turn it
+off in Steam (Settings → Controller → Desktop Layout), or turn off **Settings →
+Controller as mouse outside apps** in Homebase.
+
+**A game reacts to the stick as a mouse and a controller at once.** Set it
+back to **Controller: Native** in its options, or click the left stick to turn
+the pointer off.
+
+**Nothing happens in a full-screen program.** Full-screen programs Homebase
+didn't start are left alone. Start it from Homebase, or press **Home** to go
+back.
+
+**Windows security prompts (UAC) don't respond.** They run on a secure desktop
+that no program can send input to. Use a mouse or keyboard for those.
+
 **The buttons do the wrong thing.** **Settings → Controller buttons → Reset
 to defaults**, or **Settings → Reset bindings** for the whole map.
 

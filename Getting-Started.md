@@ -41,6 +41,7 @@ Building it yourself? See [Building from Source](Building-from-Source);
 | Open an app | Go to **Apps** and pick one. Use the left stick as a mouse and the right stick to scroll. |
 | Leave an app | Press **Start** in the app for the Homebase menu, then **Close app**. Or press **Home** to go back to Homebase and leave it running. |
 | Quick menu | Hold **Home**: switch profile, volume, power and desktop mode. |
+| Use the desktop | **Home + B** (or quick menu → Desktop mode). The left stick is the mouse, X opens Start, Y switches windows; **Home** comes back. |
 | Full screen | **F11**, the Full screen item at the bottom of the sidebar, or Settings → Start in full screen. |
 
 Next: [Controls](Controls) has the complete list.

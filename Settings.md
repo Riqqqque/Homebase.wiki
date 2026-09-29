@@ -41,6 +41,7 @@ Change a value with **A**, or with **◄ ►** for sliders and choices.
 |---|---|
 | Start with Windows | Opens Homebase as soon as you sign in to Windows |
 | Start in full screen | Opens Homebase in borderless full screen |
+| Controller as mouse outside apps | The controller drives the desktop in desktop mode, and launchers and dialogs; turn off if Steam's Desktop Layout already does this |
 | Separate browser for apps | Off: web apps open instantly in your own browser, already signed in. On: a separate Homebase browser profile |
 | Keep running in tray | Closing the window keeps Homebase in the tray |
 | Show on display | Moves Homebase to another screen |

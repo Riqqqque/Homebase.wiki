@@ -35,6 +35,18 @@ game is running, the same screen and its Options offer **Switch to**,
 **Close** (asks the game to quit, like closing its window) and **Force close**
 (ends it right away; unsaved progress is lost).
 
+## Games without controller support
+
+Some PC games only understand a mouse and keyboard. Highlight the game, press
+**Start** and switch **Controller: Native** to **Controller: Mouse & keyboard**.
+While that game is in front, the left stick moves the mouse, A and RT click,
+LT right-clicks, the D-pad sends arrow keys, B is Esc and View opens the
+on-screen keyboard. Leave games that support controllers on **Native** so
+their own controls aren't doubled.
+
+Launchers and dialogs that appear while any game runs (an EA or Ubisoft
+launcher, a store sign-in) are always controllable this way.
+
 ## Play time and sessions
 
 Homebase follows the real game process, including launcher handoffs such as

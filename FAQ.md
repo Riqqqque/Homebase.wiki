@@ -17,6 +17,13 @@ games can be added from their install folders or with **Add app**.
 Web apps use your default browser when it's Chromium-based (Edge, Chrome,
 Brave and others), otherwise another installed Chromium browser.
 
+**Can the controller drive the whole PC?**
+Mostly. Homebase itself, apps and websites, desktop mode, launchers and
+dialogs all work with it, and games without controller support can use it as
+a mouse and keyboard. The exceptions are Windows security prompts (UAC), which
+no program can send input to, and anti-cheat games that ignore simulated
+input.
+
 **Does it work without a controller?**
 Yes. Keyboard and mouse work everywhere, including paste in text fields and
 right-click for options.

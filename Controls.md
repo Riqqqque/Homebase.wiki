@@ -30,6 +30,33 @@ controller to themselves; only the Home button is shared.
 Each app's own hints appear the first time you open it, and again from the
 Homebase menu (**Controls**).
 
+## Desktop, launchers and dialogs
+
+The controller also works as a mouse and keyboard for windows Homebase didn't
+open:
+
+- **Desktop mode** (**Home + B**, or the quick menu): Windows itself.
+- **Launchers and dialogs** that appear over a game or app: an EA or Ubisoft
+  launcher, a store sign-in, a file picker, an error message.
+- **Games set to Mouse & keyboard** in their options.
+
+| Button | Does |
+|---|---|
+| Left stick | Mouse pointer |
+| Right stick, LB / RB | Scroll |
+| A | Click right after pointing; otherwise Enter (the highlighted button) |
+| RT / LT | Click / right-click |
+| B | Esc |
+| D-pad | Arrow keys |
+| X | Start menu |
+| Y | Switch windows (Task View) |
+| View | On-screen keyboard |
+| Start | Homebase menu, with **Back to …** to return |
+| Home | Back to Homebase |
+
+Full-screen programs Homebase didn't start are left alone, because they're
+usually games that read the controller themselves.
+
 ### Staying in an app
 
 While an app is open it stays in front. Clicking outside it or a stray

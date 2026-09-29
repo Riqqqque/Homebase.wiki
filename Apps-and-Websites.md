@@ -37,6 +37,12 @@ When you select a text box, the on-screen keyboard pops up by itself. It also
 appears when a page puts the cursor in a box on its own, such as a sign-in
 code screen.
 
+## Pop-ups and dialogs
+
+Sign-in windows, file pickers and other dialogs an app opens get the same
+controls as the app: pointer, scrolling, A to click or press the highlighted
+button, B for Esc, and the on-screen keyboard.
+
 ## Closing an app
 
 - In the app: **Start → Close app**.

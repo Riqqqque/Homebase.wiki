@@ -28,6 +28,19 @@ python scripts/gen_assets.py     # regenerate the logo, icons and UI sounds
 version, asks a running Homebase to quit (`homebase --quit`), installs over any
 existing copy and refreshes the icon cache when the logo changed.
 
+## Tests
+
+`cargo test --workspace` runs unit tests for every crate plus
+`controller_reaches_everything`, which starts the real app offscreen on a
+fresh profile (its own temporary data folder, no downloads) and drives it with
+controller input only. It checks that every screen and sheet can be reached
+with the D-pad, opens with its real button and closes with B.
+
+| Variable | Effect |
+|---|---|
+| `HOMEBASE_DATA_DIR` | Use this folder for data instead of `%LOCALAPPDATA%\Homebase` |
+| `HOMEBASE_NO_NETWORK` | No site icon or Steam artwork downloads |
+
 ## Outputs
 
 | File | From |
